@@ -26,5 +26,5 @@ A aplicação consiste em uma API Flask que contabiliza o número de acessos à 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/willer-barros/config-dockercompose-dockerfile.git)
    cd nome-do-repositorio
